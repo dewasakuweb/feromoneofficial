@@ -1,0 +1,729 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FEROMONE — Pheromone Concentrate</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Plus Jakarta Sans & Playfair Display -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    },
+                    colors: {
+                        obsidian: '#08060B',
+                        charcoal: '#140E1A',
+                        exoticPink: '#FF1E7A',
+                        roseGlow: '#FF66A8',
+                        vividMagenta: '#D9167A',
+                        velvetPlum: '#23112E',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #08060B;
+            background-image: 
+                radial-gradient(circle at 15% 15%, rgba(255, 30, 122, 0.14) 0%, transparent 45%),
+                radial-gradient(circle at 85% 45%, rgba(185, 28, 130, 0.14) 0%, transparent 50%),
+                radial-gradient(circle at 50% 85%, rgba(255, 30, 122, 0.12) 0%, transparent 50%);
+            color: #F9FAFB;
+            overflow-x: hidden;
+        }
+
+        /* Exotic Colorful Borders & Gradients */
+        .exotic-border {
+            position: relative;
+            background: linear-gradient(145deg, rgba(26, 16, 34, 0.92) 0%, rgba(12, 9, 16, 0.96) 100%);
+            border: 1.5px solid rgba(255, 30, 122, 0.45);
+            box-shadow: 0 12px 32px -8px rgba(255, 30, 122, 0.25), inset 0 1px 0 0 rgba(255, 180, 215, 0.15);
+        }
+
+        .exotic-border-strong {
+            position: relative;
+            background: linear-gradient(160deg, #24112B 0%, #0E0913 100%);
+            border: 2px solid #FF1E7A;
+            box-shadow: 0 0 40px rgba(255, 30, 122, 0.35), inset 0 0 24px rgba(255, 30, 122, 0.14);
+        }
+
+        .neon-text-pink {
+            text-shadow: 0 0 28px rgba(255, 30, 122, 0.7);
+        }
+
+        .btn-exotic {
+            background: linear-gradient(90deg, #FF1E7A 0%, #E11D48 50%, #FF1E7A 100%);
+            background-size: 200% auto;
+            transition: all 0.3s ease;
+            box-shadow: 0 8px 28px rgba(255, 30, 122, 0.55);
+        }
+
+        .btn-exotic:hover {
+            background-position: right center;
+            transform: translateY(-2px);
+            box-shadow: 0 14px 38px rgba(255, 30, 122, 0.8);
+        }
+
+        /* Aspect Ratio Containers */
+        .aspect-4-5 {
+            aspect-ratio: 4 / 5;
+        }
+        .aspect-9-16 {
+            aspect-ratio: 9 / 16;
+        }
+
+        /* Top Hero Gradient */
+        .bg-hero-glow {
+            background: radial-gradient(ellipse at 50% 0%, rgba(255, 30, 122, 0.26) 0%, rgba(168, 24, 112, 0.1) 45%, rgba(8, 6, 11, 0) 75%);
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-exoticPink selection:text-white">
+
+    <!-- Top Trust Bar -->
+    <header class="sticky top-0 z-40 bg-obsidian/90 backdrop-blur-md border-b border-pink-500/30">
+        <div class="max-w-5xl mx-auto px-4 py-3.5 flex items-center justify-between">
+            <div class="flex items-center gap-2.5">
+                <div class="w-3 h-3 rounded-full bg-exoticPink animate-ping"></div>
+                <span class="font-serif font-black tracking-widest text-xl sm:text-2xl text-white">
+                    FERO<span class="text-exoticPink">MONE</span>
+                </span>
+            </div>
+            <div class="flex items-center gap-2 text-xs sm:text-sm font-semibold text-pink-100">
+                <span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-pink-950/70 border border-pink-500/40">
+                    <i data-lucide="shield-check" class="w-4 h-4 text-exoticPink"></i> Privasi 100% Aman
+                </span>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="relative bg-hero-glow pt-10 pb-14 px-4">
+        <div class="max-w-3xl mx-auto text-center">
+            <!-- Main Headline -->
+            <h1 class="text-3xl sm:text-5xl md:text-6xl font-extrabold tracking-tight leading-[1.15] text-white mb-5">
+                PARFUM YANG BIKIN CEWEK <span class="text-transparent bg-clip-text bg-gradient-to-r from-exoticPink via-roseGlow to-pink-200 neon-text-pink">NGAJAK CHECK IN</span>
+            </h1>
+
+            <p class="text-xl sm:text-2xl font-bold text-pink-300 mb-6 leading-snug">
+                Satu Semprotan. Memeknya Langsung Becek Cuma Karena Bau Kamu.
+            </p>
+
+            <!-- Sub-headline -->
+            <p class="text-base sm:text-lg text-gray-100 leading-relaxed max-w-2xl mx-auto mb-8 font-normal bg-gradient-to-br from-velvetPlum/80 to-charcoal/90 p-5 sm:p-6 rounded-2xl border border-pink-500/40 shadow-lg">
+                Parfum feromon paling jahat yang pernah ada. Dirancang biar wanita di sekitarmu tiba-tiba basah, deg-degan, dan susah nahan nafsu pas nyium bau badan kamu. <strong class="text-pink-200">Bukan wangi biasa. Ini senjata biar dia langsung “lapar” sama kamu.</strong>
+            </p>
+
+            <!-- POSTER PARFUM 4:5 DIBAWAH SUB-HEADLINE (DENGAN LINK) -->
+            <div class="my-8 max-w-md mx-auto">
+                <a href="#form-order" class="block aspect-4-5 w-full rounded-3xl overflow-hidden exotic-border-strong relative group">
+                    <img src="https://cdn.phototourl.com/anon/2026-12-06-acc5deb2-bfe3-478d-beb9-13fb6e2c2b8d.jpg" 
+                         alt="Poster Parfum Feromone" 
+                         class="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-105">
+                    <div class="absolute inset-0 border-[3px] border-pink-500/35 rounded-3xl pointer-events-none"></div>
+                </a>
+            </div>
+
+            <!-- Micro Copy -->
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 mt-6 w-full max-w-2xl mx-auto text-left sm:text-center">
+                <div class="flex items-center justify-center gap-2 bg-velvetPlum/70 border border-pink-500/35 px-3.5 py-3 rounded-xl text-xs sm:text-sm font-semibold text-white">
+                    <span class="text-exoticPink text-base">✅</span> Efek terasa dalam 5–10 menit
+                </div>
+                <div class="flex items-center justify-center gap-2 bg-velvetPlum/70 border border-pink-500/35 px-3.5 py-3 rounded-xl text-xs sm:text-sm font-semibold text-white">
+                    <span class="text-exoticPink text-base">✅</span> Sudah bikin ratusan cewek “kehilangan kendali”
+                </div>
+                <div class="flex items-center justify-center gap-2 bg-velvetPlum/70 border border-pink-500/35 px-3.5 py-3 rounded-xl text-xs sm:text-sm font-semibold text-white">
+                    <span class="text-exoticPink text-base">✅</span> Stok tinggal sedikit
+                </div>
+            </div>
+
+            <!-- POSTER UTAMA 4:5 (DENGAN LINK) -->
+            <div class="mt-10 max-w-md mx-auto">
+                <a href="#form-order" class="block aspect-4-5 w-full rounded-3xl overflow-hidden exotic-border-strong relative group">
+                    <img src="https://cdn.phototourl.com/anon/2026-12-06-c322c558-a6ca-4f20-a425-fec7fa5880a2.jpg" 
+                         alt="Poster Utama Feromone" 
+                         class="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-105">
+                    <div class="absolute inset-0 border-[3px] border-pink-500/35 rounded-3xl pointer-events-none"></div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- TRUST & CREDIBILITY STRIP -->
+    <section class="py-7 px-4 border-y border-pink-500/30 bg-gradient-to-r from-obsidian via-velvetPlum/60 to-obsidian">
+        <div class="max-w-5xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-4 text-center">
+            <div class="p-3.5 rounded-2xl bg-obsidian/80 border border-pink-500/25">
+                <div class="text-exoticPink font-extrabold text-xl sm:text-2xl">98.4%</div>
+                <div class="text-xs sm:text-sm text-pink-100 font-medium mt-1">Tingkat Repeat Order</div>
+            </div>
+            <div class="p-3.5 rounded-2xl bg-obsidian/80 border border-pink-500/25">
+                <div class="text-exoticPink font-extrabold text-xl sm:text-2xl">100%</div>
+                <div class="text-xs sm:text-sm text-pink-100 font-medium mt-1">Packing Polos Rahasia</div>
+            </div>
+            <div class="p-3.5 rounded-2xl bg-obsidian/80 border border-pink-500/25">
+                <div class="text-exoticPink font-extrabold text-xl sm:text-2xl">8–12 Jam</div>
+                <div class="text-xs sm:text-sm text-pink-100 font-medium mt-1">Daya Tahan Ekstrak</div>
+            </div>
+            <div class="p-3.5 rounded-2xl bg-obsidian/80 border border-pink-500/25">
+                <div class="text-exoticPink font-extrabold text-xl sm:text-2xl">COD</div>
+                <div class="text-xs sm:text-sm text-pink-100 font-medium mt-1">Bayar Di Tempat Aman</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 2: PROBLEM -> AGITATE -->
+    <section class="py-16 px-4 relative">
+        <div class="max-w-3xl mx-auto">
+            <div class="text-center mb-8">
+                <span class="inline-block px-3.5 py-1 rounded-full bg-pink-950/80 border border-pink-500/40 text-pink-300 font-bold tracking-widest uppercase text-xs">REALITA PAHIT DI LAPANGAN</span>
+                <h2 class="text-2xl sm:text-4xl font-extrabold text-white mt-3 leading-tight">
+                    MASALAH YANG DIHADAPI KEBANYAKAN PRIA
+                </h2>
+            </div>
+
+            <!-- POSTER MASALAH 4:5 (DENGAN LINK) -->
+            <div class="mb-10 max-w-md mx-auto">
+                <a href="#form-order" class="block aspect-4-5 w-full rounded-3xl overflow-hidden exotic-border-strong relative group">
+                    <img src="https://cdn.phototourl.com/anon/2026-12-06-0234f622-f818-40e5-9821-9e08064ed87b.webp" 
+                         alt="Poster Masalah Pria" 
+                         class="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-105">
+                    <div class="absolute inset-0 border-2 border-pink-500/35 rounded-3xl pointer-events-none"></div>
+                </a>
+            </div>
+
+            <!-- Problem Copywriting Card -->
+            <div class="exotic-border rounded-3xl p-6 sm:p-10 space-y-6 text-base sm:text-lg leading-relaxed text-gray-100">
+                <p class="text-xl sm:text-2xl font-bold text-white">
+                    Kamu masih jadi cowok yang harus kerja keras biar dilirik?
+                </p>
+
+                <div class="space-y-3 pl-4 border-l-4 border-exoticPink bg-velvetPlum/50 py-4 pr-4 rounded-r-2xl">
+                    <p class="flex items-center gap-3"><span class="text-exoticPink font-bold">✕</span> Masuk ruangan, dia cuma senyum sopan.</p>
+                    <p class="flex items-center gap-3"><span class="text-exoticPink font-bold">✕</span> Deketin, dia jawab seperlunya.</p>
+                    <p class="flex items-center gap-3"><span class="text-exoticPink font-bold">✕</span> Mau gombalin, dia malah sibuk sama HP.</p>
+                </div>
+
+                <div class="pt-2">
+                    <p class="text-lg sm:text-xl font-bold text-pink-300 mb-3">Lo tau apa rahasianya?</p>
+                    <ul class="space-y-1.5 text-gray-200 font-semibold">
+                        <li>Bukan muka.</li>
+                        <li>Bukan duit.</li>
+                        <li>Bukan gaya.</li>
+                    </ul>
+                    <p class="text-2xl sm:text-3xl font-extrabold text-exoticPink mt-4 neon-text-pink">
+                        Tapi baunya.
+                    </p>
+                </div>
+
+                <div class="p-5 rounded-2xl bg-gradient-to-r from-pink-950/80 via-velvetPlum/70 to-obsidian border border-pink-500/50 text-white font-medium">
+                    Sementara ada cowok yang baunya aja bikin cewek tiba-tiba jadi lebih <span class="text-pink-300 font-bold">“lembek”</span>, lebih mudah diajak, bahkan sampai basah sebelum disentuh. <br>
+                    <span class="inline-block mt-2 font-extrabold text-exoticPink uppercase tracking-wide">Itu bukan keberuntungan.</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 3: SOLUSI + BENEFIT -->
+    <section class="py-16 px-4 bg-gradient-to-b from-obsidian via-velvetPlum/30 to-obsidian border-t border-pink-500/25">
+        <div class="max-w-3xl mx-auto">
+            <div class="text-center mb-8">
+                <span class="inline-block px-3.5 py-1 rounded-full bg-pink-950/80 border border-pink-500/40 text-pink-300 font-bold tracking-widest uppercase text-xs">FORMULA PENGUASA NALURI</span>
+                <h2 class="text-2xl sm:text-4xl font-extrabold text-white mt-3 leading-tight">
+                    INI BUKAN CAIRAN BIASA
+                </h2>
+            </div>
+
+            <!-- POSTER SOLUSI 4:5 (DENGAN LINK) -->
+            <div class="mb-10 max-w-md mx-auto">
+                <a href="#form-order" class="block aspect-4-5 w-full rounded-3xl overflow-hidden exotic-border-strong relative group">
+                    <img src="https://cdn.phototourl.com/anon/2026-12-06-25c49697-f2a9-4e2b-9430-ac2b9e90737a.jpg" 
+                         alt="Poster Solusi Feromone" 
+                         class="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-105">
+                    <div class="absolute inset-0 border-2 border-pink-500/35 rounded-3xl pointer-events-none"></div>
+                </a>
+            </div>
+
+            <!-- Solusi Copywriting Card -->
+            <div class="exotic-border rounded-3xl p-6 sm:p-10 space-y-8 text-base sm:text-lg text-gray-100">
+                <div>
+                    <p class="text-xl sm:text-2xl font-extrabold text-white leading-snug">
+                        Parfum Feromone bukan sekadar parfum.
+                    </p>
+                    <p class="text-pink-200 mt-2 font-medium">
+                        Ini senjata yang dirancang untuk membuat cewek di sekitarmu lebih mudah kehilangan kendali.
+                    </p>
+                </div>
+
+                <!-- Cara Pakai Fleksibel -->
+                <div class="bg-gradient-to-br from-velvetPlum/80 to-obsidian border border-pink-500/40 rounded-2xl p-5 sm:p-6">
+                    <h3 class="text-lg font-extrabold text-exoticPink uppercase tracking-wide mb-4 flex items-center gap-2">
+                        <i data-lucide="sparkles" class="w-5 h-5"></i> Cara Pakai Fleksibel:
+                    </h3>
+                    <div class="space-y-3">
+                        <div class="flex items-start gap-3">
+                            <span class="w-6 h-6 rounded-full bg-exoticPink text-white font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">1</span>
+                            <p class="font-medium text-white">Semprot di badan kamu (leher, dada, pergelangan tangan)</p>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <span class="w-6 h-6 rounded-full bg-exoticPink text-white font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">2</span>
+                            <p class="font-medium text-white">Atau oleskan diam-diam ke target (baju, atau area yang dekat dengannya)</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Benefit List -->
+                <div>
+                    <h3 class="text-lg font-extrabold text-white mb-4">
+                        Setelah dipakai, benefit yang sering dirasakan:
+                    </h3>
+                    <div class="grid grid-cols-1 gap-3.5">
+                        <div class="p-4 rounded-2xl bg-pink-950/30 border border-pink-500/30 flex items-start gap-3.5">
+                            <i data-lucide="flame" class="w-6 h-6 text-exoticPink shrink-0 mt-0.5"></i>
+                            <p class="text-gray-100">Bau kamu berubah menjadi magnet yang bikin dia lebih nempel dan lebih sering merhatiin kamu</p>
+                        </div>
+                        <div class="p-4 rounded-2xl bg-pink-950/30 border border-pink-500/30 flex items-start gap-3.5">
+                            <i data-lucide="flame" class="w-6 h-6 text-exoticPink shrink-0 mt-0.5"></i>
+                            <p class="text-gray-100">Cewek jadi lebih mudah diajak ngobrol, lebih responsif, dan lebih sulit menjauh</p>
+                        </div>
+                        <div class="p-4 rounded-2xl bg-pink-950/30 border border-pink-500/30 flex items-start gap-3.5">
+                            <i data-lucide="flame" class="w-6 h-6 text-exoticPink shrink-0 mt-0.5"></i>
+                            <p class="text-gray-100">Banyak pengguna melaporkan bisa membawa suasana ke arah yang lebih jauh dalam waktu singkat, termasuk <strong class="text-pink-300">ajak check-in dengan sangat mudah dan cepat</strong></p>
+                        </div>
+                        <div class="p-4 rounded-2xl bg-pink-950/30 border border-pink-500/30 flex items-start gap-3.5">
+                            <i data-lucide="flame" class="w-6 h-6 text-exoticPink shrink-0 mt-0.5"></i>
+                            <p class="text-gray-100">Cewek yang biasanya dingin atau susah, menjadi lebih <strong class="text-pink-300">“lembek”</strong>, lebih penurut, dan lebih terbuka</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Intinya Satu -->
+                <div class="p-5 sm:p-6 rounded-2xl bg-gradient-to-r from-pink-950/60 to-velvetPlum/60 border-l-4 border-exoticPink">
+                    <p class="font-extrabold text-exoticPink uppercase text-sm tracking-wider mb-1">INTINYA SATU:</p>
+                    <p class="text-white font-medium leading-relaxed">
+                        Produk ini dibuat untuk mempermudah proses. Bukan mengandalkan gombalan panjang atau penampilan semata, tapi memanfaatkan reaksi kimia yang membuat lawan jenis lebih mudah tertarik dan lebih mudah dibawa ke tahap selanjutnya.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION BARU: BAGAIMANA CARA KERJANYA -->
+    <section class="py-16 px-4 border-t border-pink-500/25 bg-gradient-to-b from-obsidian via-velvetPlum/25 to-obsidian">
+        <div class="max-w-3xl mx-auto">
+            <div class="text-center mb-8">
+                <span class="inline-block px-3.5 py-1 rounded-full bg-pink-950/80 border border-pink-500/40 text-pink-300 font-bold tracking-widest uppercase text-xs">MEKANISME ILMIAH & NALURI</span>
+                <h2 class="text-2xl sm:text-4xl font-extrabold text-white mt-3 leading-tight">
+                    BAGAIMANA CARA KERJANYA
+                </h2>
+            </div>
+
+            <div class="exotic-border-strong rounded-3xl p-6 sm:p-10 space-y-6 text-base sm:text-lg leading-relaxed text-gray-100">
+                <div>
+                    <h3 class="text-xl sm:text-2xl font-extrabold text-exoticPink mb-3">
+                        Kenapa Parfum Ini Berbeda
+                    </h3>
+                    <p class="text-white font-semibold">
+                        Parfum biasa cuma harum. Parfum ini merangsang reaksi tubuh wanita secara alami.
+                    </p>
+                </div>
+
+                <p>
+                    Di dalamnya terkandung bahan aktif seperti <strong class="text-pink-300">Androstenone</strong>, <strong class="text-pink-300">Androstenol</strong>, dan <strong class="text-pink-300">Copulins</strong> yang bekerja langsung pada indra penciuman wanita. Bahan-bahan ini memicu respons tubuh yang membuat mereka merasa lebih nyaman, lebih tertarik, dan lebih sulit menahan diri di dekatmu.
+                </p>
+
+                <div class="p-5 rounded-2xl bg-velvetPlum/70 border border-pink-500/40 space-y-2">
+                    <p class="text-white font-medium">
+                        Dalam hitungan menit, detak jantung mereka mulai naik. Tubuh mereka merespon. Fokus mereka beralih.
+                    </p>
+                    <p class="text-pink-200">
+                        Mereka tidak tahu kenapa tiba-tiba merasa <span class="font-bold text-white">“ada sesuatu”</span> yang menarik, tapi tubuh mereka sudah bereaksi lebih dulu.
+                    </p>
+                </div>
+
+                <div class="pt-2 space-y-3">
+                    <p class="text-lg font-extrabold text-exoticPink uppercase tracking-wide">
+                        Inilah bedanya:
+                    </p>
+                    <div class="pl-4 border-l-4 border-exoticPink space-y-1.5 font-semibold text-white">
+                        <p>Parfum biasa hanya membuatmu wangi.</p>
+                        <p class="text-pink-300 text-lg sm:text-xl font-extrabold">Parfum ini membuat mereka bereaksi.</p>
+                    </div>
+                </div>
+
+                <div class="p-5 rounded-2xl bg-gradient-to-r from-pink-950/80 via-velvetPlum/70 to-obsidian border border-pink-500/50 text-white font-semibold">
+                    Efeknya bukan sugesti. Efeknya adalah respons alami yang terjadi karena bahan aktif di dalamnya.
+                </div>
+            </div>
+
+            <!-- POSTER CARA KERJA 4:5 (DENGAN LINK) -->
+            <div class="mt-10 max-w-md mx-auto">
+                <a href="#form-order" class="block aspect-4-5 w-full rounded-3xl overflow-hidden exotic-border-strong relative group">
+                    <img src="https://cdn.phototourl.com/anon/2026-12-06-a0a4f10a-a05b-4252-8390-0c0c03a8fb77.webp" 
+                         alt="Poster Cara Kerja Feromone" 
+                         class="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-105">
+                    <div class="absolute inset-0 border-2 border-pink-500/35 rounded-3xl pointer-events-none"></div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 4: TESTIMONI + 5 POSTER 9:16 -->
+    <section class="py-16 px-4 border-t border-pink-500/25">
+        <div class="max-w-5xl mx-auto">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span class="inline-block px-3.5 py-1 rounded-full bg-pink-950/80 border border-pink-500/40 text-pink-300 font-bold tracking-widest uppercase text-xs">BUKTI NYATA TANPA REKAYASA</span>
+                <h2 class="text-2xl sm:text-4xl font-extrabold text-white mt-3">
+                    MEREKA YANG SUDAH BUKTIKAN EFEK LIARNYA
+                </h2>
+            </div>
+
+            <!-- 3 Text Testimonials -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
+                <!-- Testi 1 -->
+                <div class="exotic-border rounded-3xl p-6 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center gap-1 text-exoticPink mb-4">
+                            <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                        </div>
+                        <p class="text-gray-100 text-base leading-relaxed italic">
+                            “Pas pertama kali pake, temen cewek gue yang biasanya dingin tiba-tiba bilang ‘kok bau kamu bikin aneh ya…’. Malemnya dia chat minta ketemuan. Gua gak nyangka secepat itu.”
+                        </p>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-pink-500/20 flex items-center justify-between">
+                        <div>
+                            <p class="font-bold text-white">Andi, 27</p>
+                            <p class="text-xs text-pink-300 flex items-center gap-1 mt-0.5">
+                                <i data-lucide="badge-check" class="w-3.5 h-3.5 text-exoticPink"></i> Pembeli Terverifikasi
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testi 2 -->
+                <div class="exotic-border-strong rounded-3xl p-6 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center gap-1 text-exoticPink mb-4">
+                            <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                        </div>
+                        <p class="text-gray-100 text-base leading-relaxed italic">
+                            “Dipakai ke cafe. Cewek di meja sebelah terus melirik. Pas gue lewat, dia sengaja nyenggol. Nanti malamnya… ya lo tau lah. Memeknya udah basah duluan.”
+                        </p>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-pink-500/35 flex items-center justify-between">
+                        <div>
+                            <p class="font-bold text-white">Raka, 30</p>
+                            <p class="text-xs text-pink-300 flex items-center gap-1 mt-0.5">
+                                <i data-lucide="badge-check" class="w-3.5 h-3.5 text-exoticPink"></i> Pembeli Terverifikasi
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testi 3 -->
+                <div class="exotic-border rounded-3xl p-6 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center gap-1 text-exoticPink mb-4">
+                            <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                        </div>
+                        <p class="text-gray-100 text-base leading-relaxed italic">
+                            “Istri gue yang biasanya males, pas gue pake ini tiba-tiba jadi lebih haus. Malah dia yang mulai dulu. Gila sih.”
+                        </p>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-pink-500/20 flex items-center justify-between">
+                        <div>
+                            <p class="font-bold text-white">Budi, 33</p>
+                            <p class="text-xs text-pink-300 flex items-center gap-1 mt-0.5">
+                                <i data-lucide="badge-check" class="w-3.5 h-3.5 text-exoticPink"></i> Pembeli Terverifikasi
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 5 POSTER TESTIMONI (9:16 RATIO - VERTIKAL KE BAWAH SEMUA, MASING-MASING PUNYA LINK) -->
+            <div class="mt-10 max-w-sm mx-auto flex flex-col gap-6">
+                <!-- Poster Testi 1 -->
+                <a href="#form-order" class="block aspect-9-16 w-full rounded-3xl overflow-hidden exotic-border-strong group">
+                    <img src="https://cdn.phototourl.com/anon/2026-12-06-4c96381e-9f06-4cb4-a390-3f6e087c5530.webp" 
+                         alt="Poster Testimoni 1" 
+                         class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+                </a>
+                <!-- Poster Testi 2 -->
+                <a href="#form-order" class="block aspect-9-16 w-full rounded-3xl overflow-hidden exotic-border-strong group">
+                    <img src="https://cdn.phototourl.com/anon/2026-12-06-5aafcf84-7441-42d3-95da-bea519b4271e.webp" 
+                         alt="Poster Testimoni 2" 
+                         class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+                </a>
+                <!-- Poster Testi 3 -->
+                <a href="#form-order" class="block aspect-9-16 w-full rounded-3xl overflow-hidden exotic-border-strong group">
+                    <img src="https://cdn.phototourl.com/anon/2026-12-06-4a9303f2-f38b-4ce9-afc2-1ef8fd6879d0.webp" 
+                         alt="Poster Testimoni 3" 
+                         class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+                </a>
+                <!-- Poster Testi 4 -->
+                <a href="#form-order" class="block aspect-9-16 w-full rounded-3xl overflow-hidden exotic-border-strong group">
+                    <img src="https://cdn.phototourl.com/anon/2026-12-06-5aac6347-51dc-405f-88fe-69dd2af2dcdc.webp" 
+                         alt="Poster Testimoni 4" 
+                         class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+                </a>
+                <!-- Poster Testi 5 -->
+                <a href="#form-order" class="block aspect-9-16 w-full rounded-3xl overflow-hidden exotic-border-strong group">
+                    <img src="https://cdn.phototourl.com/anon/2026-12-06-5afb0dd9-fe45-43b4-a6f4-3c059dbeed8e.webp" 
+                         alt="Poster Testimoni 5" 
+                         class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- POSTER 9:16 DI ATAS PRICING (DENGAN LINK) -->
+    <section class="pt-10 pb-4 px-4">
+        <div class="max-w-sm mx-auto">
+            <a href="#form-order" class="block aspect-9-16 w-full rounded-3xl overflow-hidden exotic-border-strong relative group">
+                <img src="https://cdn.phototourl.com/anon/2026-12-06-413fd336-0c18-4164-9d2d-043f4981c1c9.webp" 
+                     alt="Poster Promo Feromone" 
+                     class="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-105">
+                <div class="absolute inset-0 border-2 border-pink-500/35 rounded-3xl pointer-events-none"></div>
+            </a>
+        </div>
+    </section>
+
+    <!-- SECTION 6: PENAWARAN PAKET (PRICING) -->
+    <section id="penawaran" class="py-14 px-4 relative">
+        <div class="max-w-4xl mx-auto">
+            <div class="text-center mb-12">
+                <span class="inline-block px-3.5 py-1 rounded-full bg-pink-950/80 border border-pink-500/40 text-pink-300 font-bold tracking-widest uppercase text-xs">PILIH SENJATA KAMU</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-3">
+                    PILIH PAKETMU SEKARANG
+                </h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-stretch">
+                <!-- PAKET 1 BOTOL -->
+                <div class="exotic-border rounded-3xl p-7 sm:p-8 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="px-3 py-1 rounded-full bg-pink-950/80 border border-pink-500/30 text-pink-200 text-xs font-bold uppercase">Paket Pemula</span>
+                        </div>
+                        <h3 class="text-2xl sm:text-3xl font-extrabold text-white">1 Botol</h3>
+                        <div class="mt-4 mb-6">
+                            <span class="text-4xl sm:text-5xl font-black text-white">Rp 99.000</span>
+                        </div>
+                        <p class="text-gray-200 text-base leading-relaxed mb-6">
+                            Coba dulu efeknya. Cocok buat yang baru mau rasain.
+                        </p>
+                        <ul class="space-y-3 text-sm text-gray-200 mb-8">
+                            <li class="flex items-center gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-exoticPink"></i> 1 Botol Konsentrat Feromone Murni</li>
+                            <li class="flex items-center gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-exoticPink"></i> Packing Hitam Polos (Privasi Aman)</li>
+                            <li class="flex items-center gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-exoticPink"></i> Bisa COD (Bayar di Tempat)</li>
+                        </ul>
+                    </div>
+                    <a href="#form-order" 
+                       class="block text-center w-full py-4 rounded-2xl border-2 border-exoticPink text-white font-extrabold text-base hover:bg-exoticPink transition uppercase tracking-wide">
+                        AMBIL 1 BOTOL
+                    </a>
+                </div>
+
+                <!-- PAKET 2 BOTOL (PALING LARIS) -->
+                <div class="exotic-border-strong rounded-3xl p-7 sm:p-8 flex flex-col justify-between relative transform md:-translate-y-2">
+                    <!-- Badge Paling Laris -->
+                    <div class="absolute -top-4 left-1/2 -translate-x-1/2 bg-gradient-to-r from-exoticPink via-roseGlow to-vividMagenta text-white text-xs sm:text-sm font-black px-5 py-1.5 rounded-full uppercase tracking-wider shadow-lg whitespace-nowrap">
+                        🔥 PALING LARIS • HEMAT RP 49.000
+                    </div>
+
+                    <div>
+                        <div class="flex items-center justify-between mb-4 mt-2">
+                            <span class="px-3 py-1 rounded-full bg-exoticPink/25 border border-exoticPink text-pink-200 text-xs font-bold uppercase">Rekomendasi Utama</span>
+                        </div>
+                        <h3 class="text-2xl sm:text-3xl font-extrabold text-white">2 Botol <span class="text-exoticPink text-lg font-bold">(Paling Laris)</span></h3>
+                        
+                        <div class="mt-4 mb-6">
+                            <div class="text-gray-400 line-through text-lg font-semibold">Rp 198.000</div>
+                            <div class="flex items-baseline gap-3">
+                                <span class="text-4xl sm:text-5xl font-black text-exoticPink neon-text-pink">Rp 149.000</span>
+                            </div>
+                            <span class="inline-block mt-2 px-3 py-1 rounded-lg bg-pink-950 text-pink-200 text-xs font-bold border border-pink-500/50">
+                                Hemat Rp 49.000
+                            </span>
+                        </div>
+
+                        <p class="text-white text-base leading-relaxed mb-6 font-medium">
+                            Paling banyak dipilih. Banyak yang bilang 1 botol enggak cukup karena efeknya bikin ketagihan.
+                        </p>
+
+                        <ul class="space-y-3 text-sm text-gray-100 mb-8">
+                            <li class="flex items-center gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-exoticPink"></i> <strong>2 Botol</strong> Konsentrat Feromone Murni</li>
+                            <li class="flex items-center gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-exoticPink"></i> 1 Untuk Dipakai di Badan, 1 Untuk Oles Target</li>
+                            <li class="flex items-center gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-exoticPink"></i> Prioritas Pengiriman Hari Ini + Privasi 100%</li>
+                            <li class="flex items-center gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-exoticPink"></i> Bisa COD (Bayar di Tempat)</li>
+                        </ul>
+                    </div>
+
+                    <a href="#form-order" 
+                       class="btn-exotic block text-center w-full py-4 rounded-2xl text-white font-extrabold text-base uppercase tracking-wide">
+                        🔥 AMBIL 2 BOTOL SEKARANG
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TRUST & PRIVACY GUARANTEE -->
+    <section class="border-t border-pink-500/25 bg-gradient-to-b from-obsidian to-velvetPlum/30 py-12 px-4">
+        <div class="max-w-4xl mx-auto text-center space-y-6">
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 text-left">
+                <div class="p-4 rounded-2xl bg-obsidian/80 border border-pink-500/25 flex items-start gap-3">
+                    <i data-lucide="lock" class="w-6 h-6 text-exoticPink shrink-0"></i>
+                    <div>
+                        <h4 class="font-bold text-white text-sm">Privasi Terjamin 100%</h4>
+                        <p class="text-xs text-gray-300 mt-1">Nama produk disamarkan di resi pengiriman. Kurir tidak akan tahu isinya.</p>
+                    </div>
+                </div>
+                <div class="p-4 rounded-2xl bg-obsidian/80 border border-pink-500/25 flex items-start gap-3">
+                    <i data-lucide="truck" class="w-6 h-6 text-exoticPink shrink-0"></i>
+                    <div>
+                        <h4 class="font-bold text-white text-sm">Pengiriman Cepat & COD</h4>
+                        <p class="text-xs text-gray-300 mt-1">Pesan sekarang, bayar tunai saat paket sampai di tanganmu.</p>
+                    </div>
+                </div>
+                <div class="p-4 rounded-2xl bg-obsidian/80 border border-pink-500/25 flex items-start gap-3">
+                    <i data-lucide="shield-alert" class="w-6 h-6 text-exoticPink shrink-0"></i>
+                    <div>
+                        <h4 class="font-bold text-white text-sm">Gunakan Dengan Bijak</h4>
+                        <p class="text-xs text-gray-300 mt-1">Khusus pria dewasa 21+. Efek daya tarik dapat sangat intens.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FORM ORDER EMBED PALING BAWAH -->
+    <section id="form-order" class="pt-10 pb-8 bg-obsidian border-t border-pink-500/30">
+        <div class="max-w-[480px] mx-auto w-full">
+            <div class="text-center mb-5 px-4">
+                <span class="inline-block px-3.5 py-1 rounded-full bg-pink-950/80 border border-pink-500/40 text-pink-300 font-bold tracking-widest uppercase text-xs">FORMULIR PEMESANAN RESMI</span>
+                <h2 class="text-2xl font-extrabold text-white mt-2">
+                    ISI DATA PENGIRIMAN DI BAWAH INI
+                </h2>
+            </div>
+
+            <!-- Wadah Render Form Order Full-Width HP Tanpa Border -->
+            <div id="embed-form-container" class="w-full overflow-hidden bg-white relative min-h-[450px]"></div>
+
+            <!-- =====================================================================
+                 [TEMPEL / GANTI KODE EMBED FORM ORDER DI DALAM TAG <template> DI BAWAH INI]
+                 Cukup hapus isi di dalam <template> ini lalu paste kode embed baru Anda
+                 ===================================================================== -->
+            <template id="custom-order-embed">
+                <!-- OrderOnline Embed Code - v8.0.2 -->
+                <div class="ooef">
+                    <form class="orderonline-embed-form" data-username="nikastore" data-product-slug="cairan-perangsang-fb" data-product-id="6a2574f185ab405aeb0faba3" id="oo-embed-form-cairan-perangsang-fb-2155" data-origin="orderonline">
+                        <div class="ooef-loader">
+                            <style>
+                                .ooef-loader{visibility: hidden;opacity: 0;position: absolute;left: 0;right: 0;top: 0;bottom: 0;display: flex;justify-content: center;align-items: center;flex-direction: column;animation: ooLoadingIn 10s ease;-webkit-animation: ooLoadingIn 10s ease;animation-fill-mode: forwards;overflow: hidden}
+                                @keyframes ooLoadingIn{0%{visibility: hidden;opacity: 0}20%{visibility: visible;opacity: 0}100%{visibility: visible;opacity: 1}}
+                                @-webkit-keyframes ooLoadingIn{0%{visibility: hidden;opacity: 0}20%{visibility: visible;opacity: 0}100%{visibility: visible;opacity: 1}}
+                                .ooef-loader>div,.ooef-loader>div:after{border-radius: 50%;width: 2.5rem;height: 2.5rem}
+                                .ooef-loader>div{font-size: 10px;position: relative;text-indent: -9999em;border: .25rem solid #f5f5f5;border-left: .25rem solid #55c4cf;-webkit-transform: translateZ(0);-ms-transform: translateZ(0);transform: translateZ(0);-webkit-animation: ooLoading 1.1s infinite linear;animation: ooLoading 1.1s infinite linear}
+                                .ooef-loader.error>div{border-left: .25rem solid #ff4500;animation-duration: 5s}
+                                @-webkit-keyframes ooLoading{0%{-webkit-transform: rotate(0);transform: rotate(0)}100%{-webkit-transform: rotate(360deg);transform: rotate(360deg)}}
+                                @keyframes ooLoading{0%{-webkit-transform: rotate(0);transform: rotate(0)}100%{-webkit-transform: rotate(360deg);transform: rotate(360deg)}}
+                            </style>
+                            <div aria-live="polite" role="status"><div>Loading...</div></div>
+                        </div>
+                    </form>
+                </div>
+                <script>
+                    if (typeof xLogError != 'function') {
+                        var xLogError = function (error) {
+                            var req = new XMLHttpRequest();
+                            var payload = JSON.stringify({ url: document.location.href, line: error.line, stack: error.stack });
+                            var params = 'message=' + encodeURIComponent(error.name) + '&payload=' + encodeURIComponent(payload) + '&type=embed&level=error';
+                            req.open('POST', 'https://api.orderonline.id/log', true);
+                            req.setRequestHeader('Content-type', 'application/x-www-form-urlencoded');
+                            req.send(params);
+                        };
+                    }
+                    try {
+                        if (typeof xEmbedScript != 'function') {
+                            var xEmbedScript = function () {
+                                !function(w, d, e, v, id, t, s) {
+                                    if (d.getElementById(id)) return;
+                                    t = d.createElement(e); t.async = !0; t.src = v; t.id = id;
+                                    s = d.getElementsByTagName(e)[0]; s.parentNode.insertBefore(t, s);
+                                }(window, document, 'script', 'https://cdn.orderonline.id/js/embed-v2-slim.min.js?v=8.0.2', 'oo-embed-js');
+                            };
+                        }
+                        if (typeof xEmbedInit != 'function') {
+                            var xEmbedInit = function (w, n) {
+                                if (w.ooe) return;
+                                n = w.ooe = function() { n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments) };
+                                if (!w._ooe) w._ooe = n;
+                                n.push = n; n.loaded = !0; n.version = '8.0.2'; n.queue = [];
+                            };
+                        }
+                        xEmbedInit(window);
+                        ooe('setup', 'redirect', 'https://nikastore.orderonline.id');
+                        ooe('init', '698ae70bbde8cad30d0e56d1', '6a2574f185ab405aeb0faba3', '6a25781de702d6cb8b03257f', 'oo-embed-form-cairan-perangsang-fb-2155', {"mode":"page","action":"Klik untuk pemesanan","title":"Form Pemesanan","triggerPixel":false,"triggerGtm":false});
+                        if (!window.jQuery) {
+                            !function(w, d, e, v, id, t, s) {
+                                if (d.getElementById(id)) return;
+                                t = d.createElement(e); t.async = !0; t.src = v; t.id = id;
+                                t.addEventListener('load', xEmbedScript);
+                                s = d.getElementsByTagName(e)[0]; s.parentNode.insertBefore(t, s);
+                            }(window, document, 'script', 'https://cdn.orderonline.id/js/vendor/jquery.min.js', 'oo-embed-jquery');
+                        } else {
+                            xEmbedScript();
+                        }
+                    } catch (e) {
+                        xLogError(e);
+                        throw e;
+                    }
+                </script>
+                <!-- End OrderOnline Embed Code -->
+            </template>
+            <!-- =====================================================================
+                 [AKHIR AREA EMBED FORM ORDER]
+                 ===================================================================== -->
+
+            <p class="text-center text-xs text-gray-400 mt-8 px-4">
+                &copy; 2026 FEROMONE INDONESIA. All Rights Reserved.
+            </p>
+        </div>
+    </section>
+
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+
+        // Render otomatis kode embed dari <template id="custom-order-embed">
+        // Mendukung script bawaan OrderOnline, Scalev, iframe, dll agar langsung aktif saat diganti
+        document.addEventListener('DOMContentLoaded', function () {
+            const container = document.getElementById('embed-form-container');
+            const template = document.getElementById('custom-order-embed');
+            if (container && template) {
+                const clone = document.importNode(template.content, true);
+                const scripts = clone.querySelectorAll('script');
+                scripts.forEach(oldScript => {
+                    const newScript = document.createElement('script');
+                    Array.from(oldScript.attributes).forEach(attr => newScript.setAttribute(attr.name, attr.value));
+                    newScript.textContent = oldScript.textContent;
+                    oldScript.parentNode.replaceChild(newScript, oldScript);
+                });
+                container.appendChild(clone);
+            }
+        });
+    </script>
+</body>
+</html>
